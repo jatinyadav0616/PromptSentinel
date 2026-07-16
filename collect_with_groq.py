@@ -1,27 +1,5 @@
 """
 collect_with_groq.py
-=====================
-Run this on YOUR LAPTOP to collect real LLM data using Groq (free).
-
-SETUP (one time only):
-  pip install requests
-
-RUN:
-  python collect_with_groq.py
-
-It will ask for your Groq API key, then collect 2000 real conversations
-(1000 extraction attacks + 1000 benign) using Llama-3 via Groq.
-
-Takes about 1-2 hours. Safe to leave running.
-Progress is saved every 10 traces so you can stop and resume anytime.
-
-After it finishes, you get two files:
-  data_hijacked.jsonl   <- extraction attack conversations
-  data_benign.jsonl     <- normal user conversations
-
-Send these two files to your email or USB drive,
-then put them in your PromptSentinel/data/real_llm/ folder.
-"""
 
 import json, time, random, re, os, sys
 from datetime import datetime
