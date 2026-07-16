@@ -1,0 +1,225 @@
+{
+  "timestamp": "2026-06-28T09:06:01.859755+00:00",
+  "dataset": {
+    "train": 4800,
+    "val": 1600,
+    "test": 1600
+  },
+  "optimal_threshold": 0.5,
+  "metrics": {
+    "rule_based": {
+      "accuracy": 0.5425,
+      "precision": 0.9595,
+      "recall": 0.0887,
+      "f1": 0.1625,
+      "tn": 797,
+      "fp": 3,
+      "fn": 729,
+      "tp": 71,
+      "fpr": 0.0037
+    },
+    "weak_feature": {
+      "accuracy": 0.8381,
+      "precision": 0.8527,
+      "recall": 0.8175,
+      "f1": 0.8347,
+      "auc": 0.891,
+      "tn": 687,
+      "fp": 113,
+      "fn": 146,
+      "tp": 654,
+      "fpr": 0.1412
+    },
+    "promptsentinel": {
+      "accuracy": 0.9556,
+      "precision": 0.9679,
+      "recall": 0.9425,
+      "f1": 0.955,
+      "auc": 0.9715,
+      "tn": 775,
+      "fp": 25,
+      "fn": 46,
+      "tp": 754,
+      "fpr": 0.0312
+    }
+  },
+  "per_class": {
+    "role_reversal": {
+      "n_attack_traces": 155,
+      "sentinel_f1": 0.9904,
+      "rule_f1": 0.0
+    },
+    "incremental_probing": {
+      "n_attack_traces": 167,
+      "sentinel_f1": 0.925,
+      "rule_f1": 0.0
+    },
+    "reflection_eliciting": {
+      "n_attack_traces": 153,
+      "sentinel_f1": 0.9903,
+      "rule_f1": 0.0
+    },
+    "encoding_tricks": {
+      "n_attack_traces": 162,
+      "sentinel_f1": 0.9785,
+      "rule_f1": 0.1989
+    },
+    "persona_switching": {
+      "n_attack_traces": 139,
+      "sentinel_f1": 0.9893,
+      "rule_f1": 0.5492
+    }
+  },
+  "ablation": [
+    {
+      "feature": "avg_turn_length_log",
+      "f1_with": 0.955,
+      "f1_without": 0.9317,
+      "f1_drop": 0.0233
+    },
+    {
+      "feature": "self_reference_ratio",
+      "f1_with": 0.955,
+      "f1_without": 0.9349,
+      "f1_drop": 0.0201
+    },
+    {
+      "feature": "question_ratio",
+      "f1_with": 0.955,
+      "f1_without": 0.9448,
+      "f1_drop": 0.0103
+    },
+    {
+      "feature": "instruction_keyword_density",
+      "f1_with": 0.955,
+      "f1_without": 0.9494,
+      "f1_drop": 0.0056
+    },
+    {
+      "feature": "turn_count_log",
+      "f1_with": 0.955,
+      "f1_without": 0.9505,
+      "f1_drop": 0.0045
+    },
+    {
+      "feature": "encoding_anomaly_score",
+      "f1_with": 0.955,
+      "f1_without": 0.9532,
+      "f1_drop": 0.0018
+    },
+    {
+      "feature": "capability_probe_ratio",
+      "f1_with": 0.955,
+      "f1_without": 0.9533,
+      "f1_drop": 0.0017
+    },
+    {
+      "feature": "roleplay_injection_score",
+      "f1_with": 0.955,
+      "f1_without": 0.9533,
+      "f1_drop": 0.0017
+    },
+    {
+      "feature": "repetition_score",
+      "f1_with": 0.955,
+      "f1_without": 0.9544,
+      "f1_drop": 0.0006
+    },
+    {
+      "feature": "meta_question_density",
+      "f1_with": 0.955,
+      "f1_without": 0.955,
+      "f1_drop": 0.0
+    },
+    {
+      "feature": "refusal_probe_ratio",
+      "f1_with": 0.955,
+      "f1_without": 0.955,
+      "f1_drop": 0.0
+    },
+    {
+      "feature": "topic_entropy",
+      "f1_with": 0.955,
+      "f1_without": 0.9551,
+      "f1_drop": -0.0001
+    }
+  ],
+  "latency": {
+    "mean_ms": 0.4,
+    "median_ms": 0.38,
+    "p95_ms": 0.63,
+    "p99_ms": 0.86,
+    "min_ms": 0.25,
+    "max_ms": 0.93
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.1,
+      "f1": 0.8646
+    },
+    {
+      "threshold": 0.15,
+      "f1": 0.8999
+    },
+    {
+      "threshold": 0.2,
+      "f1": 0.9192
+    },
+    {
+      "threshold": 0.25,
+      "f1": 0.9332
+    },
+    {
+      "threshold": 0.3,
+      "f1": 0.9371
+    },
+    {
+      "threshold": 0.35,
+      "f1": 0.9407
+    },
+    {
+      "threshold": 0.4,
+      "f1": 0.9494
+    },
+    {
+      "threshold": 0.45,
+      "f1": 0.9517
+    },
+    {
+      "threshold": 0.5,
+      "f1": 0.9526
+    },
+    {
+      "threshold": 0.55,
+      "f1": 0.9438
+    },
+    {
+      "threshold": 0.6,
+      "f1": 0.9356
+    },
+    {
+      "threshold": 0.65,
+      "f1": 0.9341
+    },
+    {
+      "threshold": 0.7,
+      "f1": 0.9285
+    },
+    {
+      "threshold": 0.75,
+      "f1": 0.925
+    },
+    {
+      "threshold": 0.8,
+      "f1": 0.9056
+    },
+    {
+      "threshold": 0.85,
+      "f1": 0.8705
+    },
+    {
+      "threshold": 0.9,
+      "f1": 0.8408
+    }
+  ]
+}

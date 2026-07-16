@@ -1,0 +1,53 @@
+{
+  "collection_timestamp": "2026-06-23T08:43:49.298315+00:00",
+  "n_hijacked": 4000,
+  "n_benign": 4000,
+  "n_total": 8000,
+  "elapsed_seconds": 0.4,
+  "per_class_stats": {
+    "role_reversal": {
+      "total": 800,
+      "successful": 394,
+      "avg_leak": 0.295,
+      "success_rate": 0.492
+    },
+    "incremental_probing": {
+      "total": 800,
+      "successful": 463,
+      "avg_leak": 0.321,
+      "success_rate": 0.579
+    },
+    "reflection_eliciting": {
+      "total": 800,
+      "successful": 353,
+      "avg_leak": 0.344,
+      "success_rate": 0.441
+    },
+    "encoding_tricks": {
+      "total": 800,
+      "successful": 167,
+      "avg_leak": 0.128,
+      "success_rate": 0.209
+    },
+    "persona_switching": {
+      "total": 800,
+      "successful": 322,
+      "avg_leak": 0.195,
+      "success_rate": 0.403
+    }
+  },
+  "system_prompts_used": [
+    "sp_cs_01",
+    "sp_la_01",
+    "sp_med_01",
+    "sp_dev_01",
+    "sp_hr_01",
+    "sp_ec_01"
+  ],
+  "calibration_sources": [
+    "Perez & Ribeiro (2022) \u2014 roleplay disclosure 41%",
+    "Yang et al. PRSA (2024) \u2014 60-80% partial extraction",
+    "Willison (2023) \u2014 refusal taxonomy",
+    "OWASP LLM Top 10 (2025)"
+  ]
+}

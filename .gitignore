@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trained models (too large for GitHub — use releases)
+experiments/results/*.joblib
+
+# Keep results JSON but not binary models
+!experiments/results/final_results.json
+!experiments/results/evaluation_results.json
+
+# API keys
+.env
+secrets.yaml

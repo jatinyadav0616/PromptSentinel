@@ -1,0 +1,24 @@
+# experiments/configs/default.yaml
+# Default configuration for PromptSentinel evaluation
+
+dataset:
+  n_per_class: 800          # traces per attack class (5 classes = 4000 hijacked)
+  train_ratio: 0.60
+  val_ratio: 0.20
+  test_ratio: 0.20
+  random_seed: 42
+
+model:
+  type: logistic_regression
+  C: 1.0
+  class_weight: balanced
+  max_iter: 1000
+
+sentinel:
+  threshold: auto           # "auto" = optimize on val set, or set a float
+
+evaluation:
+  n_latency_samples: 200
+  metrics: [f1, precision, recall, auc, fpr]
+
+results_dir: experiments/results

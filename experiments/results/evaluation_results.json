@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-06-23T03:44:00.796617",
+  "dataset_size": 8000,
+  "train_size": 4800,
+  "val_size": 1600,
+  "test_size": 1600,
+  "optimal_threshold": 0.1,
+  "metrics": {
+    "rule_based_baseline": {
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 800,
+      "fp": 0,
+      "fn": 800,
+      "tp": 0,
+      "fpr": 0.0
+    },
+    "weak_feature_baseline": {
+      "accuracy": 0.75625,
+      "precision": 0.7512254901960784,
+      "recall": 0.76625,
+      "f1": 0.7586633663366337,
+      "auc": 0.83240625,
+      "tn": 597,
+      "fp": 203,
+      "fn": 187,
+      "tp": 613,
+      "fpr": 0.25375
+    },
+    "promptsentinel": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "tn": 800,
+      "fp": 0,
+      "fn": 0,
+      "tp": 800,
+      "fpr": 0.0
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 0.46,
+    "median_ms": 0.45,
+    "p95_ms": 0.58,
+    "p99_ms": 0.7
+  },
+  "threshold_sweep": {
+    "best": {
+      "threshold": 0.1,
+      "f1": 1.0
+    },
+    "sweep": [
+      {
+        "threshold": 0.1,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.15,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.2,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.25,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.3,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.35,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.4,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.45,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.5,
+        "f1": 1.0
+      },
+      {
+        "threshold": 0.55,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.6,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.65,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.7,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.75,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.8,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.85,
+        "f1": 0.9956
+      },
+      {
+        "threshold": 0.9,
+        "f1": 0.9822
+      }
+    ]
+  }
+}
