@@ -1,23 +1,5 @@
 """
 solo_annotate.py
-=================
-Annotation tool for ONE person working alone.
-
-You run this THREE TIMES:
-  Week 1:  python solo_annotate.py --session 1
-  Week 2:  python solo_annotate.py --session 2
-  Week 3:  python solo_annotate.py --session 3
-
-After session 3:
-  python solo_annotate.py --kappa
-
-This produces a valid intra-rater reliability score (Cohen's Kappa)
-that is accepted in academic papers when working solo.
-
-IMPORTANT: Wait at least 5 days between each session so you
-forget which conversations you labeled before. This makes the
-comparison meaningful.
-"""
 
 import json, random, os, sys
 from pathlib import Path
