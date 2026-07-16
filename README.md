@@ -6,7 +6,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![No GPU Required](https://img.shields.io/badge/GPU-not%20required-green.svg)]()
 
-> **One-line summary:** LLM apps hide system prompts. Attackers extract them across 5–8 innocent-looking questions. No existing tool catches this. PromptSentinel does — in 0.41 ms, on a laptop CPU, with F1 = 0.9550.
 
 ---
 
@@ -33,7 +32,7 @@ When companies deploy LLM chatbots, they write a **system prompt** — a secret 
 ## Quickstart
 
 ```bash
-git clone https://github.com/[yourusername]/PromptSentinel
+git clone https://github.com/jatinyadav0616/PromptSentinel
 cd PromptSentinel
 pip install -r requirements.txt
 python scripts/demo.py
@@ -48,7 +47,6 @@ PromptSentinel/
 ├── src/
 │   ├── attacks/extraction_attacks.py    ← 5 attack classes
 │   ├── defense/sentinel.py              ← PromptSentinel detector
-│   ├── evaluation/full_evaluation.py    ← all paper tables
 │   ├── simulation/response_engine.py    ← calibrated response sim
 │   └── utils/llm_client.py             ← OpenAI/Anthropic/Ollama
 ├── data/
@@ -108,19 +106,6 @@ docker run promptsentinel
 ```
 
 ---
-
-## Citation
-
-```bibtex
-@inproceedings{yourname2027promptsentinel,
-  title     = {PromptSentinel: Detecting Indirect System Prompt Leakage
-               in LLM Applications via Behavioral Fingerprinting},
-  author    = {[Your Name]},
-  booktitle = {Proceedings of NDSS Symposium 2027},
-  year      = {2027}
-}
-```
-
 ## License
 
 MIT — see [LICENSE](LICENSE)
